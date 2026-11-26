@@ -1,0 +1,10 @@
+const express = require('express');
+const { getItems, getAdminItems, saveItem, deleteItem } = require('../controllers/companyMenuController');
+const { protect, authorize } = require('../middlewares/authMiddleware');
+const router = express.Router();
+router.get('/', getItems);
+router.get('/admin', protect, authorize('admin'), getAdminItems);
+router.post('/', protect, authorize('admin'), saveItem);
+router.put('/:id', protect, authorize('admin'), saveItem);
+router.delete('/:id', protect, authorize('admin'), deleteItem);
+module.exports = router;
