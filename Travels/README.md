@@ -1,5 +1,7 @@
 # React + Vite
 
+> **Deploying or updating on cPanel?** See [`../DEPLOYMENT.md`](../DEPLOYMENT.md) for the full frontend/backend deployment and update guide.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:

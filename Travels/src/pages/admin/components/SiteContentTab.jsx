@@ -128,7 +128,7 @@ export default function SiteContentTab() {
   };
 
   return (
-    <div className="space-y-8 max-w-4xl">
+    <div className="w-full max-w-none space-y-8">
       {/* Language Switcher Bar for Admin Content Editing */}
       <div className="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-3">
         <div>

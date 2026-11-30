@@ -1,14 +1,13 @@
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vite";
-import cloudflareTunnel from "vite-plugin-cloudflare-tunnel";
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), tailwindcss(), cloudflareTunnel()],
-  
+  plugins: [react(), tailwindcss()],
+
   // ADDED THIS LINE: Ensures assets load from the root directory on cPanel
-  base: '/', 
+  base: "/",
 
   server: {
     port: 5173,

@@ -140,7 +140,7 @@ export default function TestimonialsTab() {
   };
 
   return (
-    <div className="space-y-8 max-w-6xl">
+    <div className="w-full max-w-none space-y-8">
       {/* Top Banner */}
       <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>

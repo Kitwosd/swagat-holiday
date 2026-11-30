@@ -203,11 +203,11 @@ export default function Navbar({
                 {whatsappDisplay}
               </a>
             </span>
-            <span className="text-slate-600">•</span>
+            {/* <span className="text-slate-600">•</span>
             <span className="flex items-center gap-1.5 hover:text-white transition">
               <Mail className="w-3.5 h-3.5 text-brand-gold shrink-0" />
               <a href="mailto:hello@swagattravels.com">hello@swagattravels.com</a>
-            </span>
+            </span> */}
           </div>
 
           <div className="flex items-center space-x-4">

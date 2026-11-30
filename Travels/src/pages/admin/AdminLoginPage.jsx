@@ -163,22 +163,22 @@ export default function AdminLoginPage() {
           </form>
 
           {/* Quick Demo Helper Button */}
-          <div className="mt-6 pt-5 border-t border-slate-700/60">
-            <button
+          {/* <div className="mt-6 pt-5 border-t border-slate-700/60"> */}
+            {/* <button
               type="button"
               onClick={handleFillDemo}
               className="w-full py-2 px-3 rounded-lg bg-slate-700/50 hover:bg-slate-700 border border-slate-600 text-slate-300 text-xs font-semibold flex items-center justify-center gap-1.5 transition cursor-pointer"
-            >
-              <span>Fill Default Admin Credentials</span>
-            </button>
-            <p className="text-[11px] text-center text-slate-500 mt-2">
+            > */}
+              {/* <span>Fill Default Admin Credentials</span> */}
+            {/* </button> */}
+            {/* <p className="text-[11px] text-center text-slate-500 mt-2">
               Default:{" "}
               <code className="text-amber-300/80">admin@agaaman.com</code> /{" "}
               <code className="text-amber-300/80">admin123456</code>
-            </p>
+            </p> */}
           </div>
         </div>
       </div>
-    </div>
+    // </div>
   );
 }
